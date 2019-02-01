@@ -12,7 +12,7 @@ RemoteJavaRobot is the most helpfull for you if you write tests with Java and Se
 ### Getting Started 
 You can use **RemoteRobot** by 2 ways:
  - [run **remote-robot-server** directly on remote host to interact with it](https://github.com/jaqat/remoterobot/wiki/DIrect-using-RemoteRobot's-server)
- - use custom Selenoid images with integrated **RemoteRobot** (https://github.com/jaqat/remoterobot/wiki/Selenoid-integration)
+ - [use custom Selenoid images with integrated **RemoteRobot**] (https://github.com/jaqat/remoterobot/wiki/Selenoid-integration)
 
 ### Docker-images
 For integration with Selenoid (GGR) you can use prebuild [docker-images](https://hub.docker.com/u/remoterobot).
