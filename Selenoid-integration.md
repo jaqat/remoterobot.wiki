@@ -1,0 +1,1 @@
+If you want to use RemoteRobot in your web-tests based on Selenoid (GGR) - you can use our custom pre-build docker-images.
