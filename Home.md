@@ -22,11 +22,11 @@ RemoteJavaRobot is the most helpfull for you if you write tests with Java and Se
 > URL machineWithRemoteRobotServerUrl = new URL("http://remote-host:5555")
 > RemoteRobot robot = RemoteRobot(remoteHostWithRemoteRobotServerUrl);
 4. And use available actions with remote machine:
-> remoteRobot.mouseClick(100, 200, InputEvent.BUTTON1_DOWN_MASK); // click by left mouse button at coordinates: 100x200
+> remoteRobot.mouseClick(100, 200, InputEvent.BUTTON1_DOWN_MASK);
 
-> remoteRobot.pressKey(VK_T); // press and release keyboard key 'T'
+> remoteRobot.pressKey(VK_T);
 
-> Color color = remoteRobot.getPixelColor(100, 200); // get color of pixel by coordinates 100x200
+> Color color = remoteRobot.getPixelColor(100, 200);
 
 > remoteRobot.captureScreen("/home/user/screenshots/ScreenshotOfRemoteScreen.png");
 
