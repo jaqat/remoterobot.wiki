@@ -91,15 +91,13 @@ Docker-images with **RemoteRobot** you can find [here](https://hub.docker.com/u/
 
 There is a naming policy of our docker-images:
 ```
-remoterobot/selenoid_<browser><browser version>:v<RemoteRobot server version>
+remoterobot/selenoid_<browser><browser_version>:v<RemoteRobot_server_version>
 ```
 for example:
-  Docker-image **remoterobot/selenoid_chrome_72.0:v0.1** : 
-* contains browser Chrome v 72.0 (based on original Selenoid's docker-image selenoid/chrome:72.0 )
-* contains RemoteRobot's server v 0.1
+  Docker-image **remoterobot/selenoid_chrome_72.0:v0.1** contains: 
+* browser Chrome v 72.0 (based on original Selenoid's docker-image selenoid/chrome:72.0 )
+* RemoteRobot's server v 0.1
 
 #### There is no **_latest_** tag for RemoteRobot containers !!! 
 Because you have to use Java-client and docker-images with identical Major.Minor version for compatibility. So you can decide which version of the server you are using.
-
-# Selenoid Images
 
