@@ -1,8 +1,6 @@
 If you use **Selenoid (GGR)** to run web-tests in containers' browsers - you can use our pre-build docker-images with RemoteRobot installed.
 
-Docker-images with **RemoteRobot** you can find [here](https://hub.docker.com/u/remoterobot).
-
-Severral steps to inetrate with Selenoid:
+### Simple steps to integrate with Selenoid:
 1. Edit your **browsers.json** config file to use docker-images with **RemoteRobot**:
 ```json
 {
@@ -32,7 +30,13 @@ Severral steps to inetrate with Selenoid:
 ```
 2. (Re)Start Selenoid with updated **browsers.json** config file.
 3. Add dependency to your project:
-
+```xml
+   <dependency>
+        <groupId>com.github.jaqat.remoterobot</groupId>
+        <artifactId>client</artifactId>
+        <version>${version}</version>
+    </dependency>
+```
 4. Get instance of **RemoteRobot** in your code:
 ```
 URL selenoidUrl = new URL("http://selenoid:4444");
@@ -41,3 +45,15 @@ RemoteWebDriver remoteWebDriver = new RemoteWebDriver(selenoidUrl, new ChromeOpt
 RemoteRobot remoteRobot = SelenoidUtils..getRemoteRobot(selenoidUrl, remoteWebDriver);
 remoteRobot.mouseClick(100, 100, InputEvent.BUTTON1_DOWN_MASK);
 ```
+
+### Selenoid browsers' imaages with RemoteRobot
+Docker-images with **RemoteRobot** you can find [here](https://hub.docker.com/u/remoterobot). They are based on original Selenoid images with installed JRE 8 and RemoteRobot server.
+
+There is a naming policy of our docker-images:
+```
+remoterobot/selenoid_<browser><browser version>:v<RemoteRobot server version>
+```
+for example:
+  Docker-image **remoterobot/selenoid_chrome_72.0:v0.1** : 
+* contains browser Chrome v 72.0 (based on original Selenoid's docker-image selenoid/chrome:72.0 )
+* contains RemoteRobot's server v 0.1
