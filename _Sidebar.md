@@ -1,1 +1,1 @@
-[Selenoid integration](https://github.com/jaqat/remoterobot/wiki#selenoid_integration)
+[Selenoid integration](https://github.com/jaqat/remoterobot/wiki/#selenoid_integration)
