@@ -41,7 +41,6 @@ You need to choose _standalone mode_ if there is a remote host that you want int
 ## Selenoid integration
 If you use **Selenoid (GGR)** to run web-tests in browsers into docker-containers - you can use our pre-build docker-images with RemoteRobot installed.
 
-## Simple steps to integrate with Selenoid:
 1. Edit your Selenoid's  **browsers.json** config file to use docker-images with **RemoteRobot** (note the additional option **publishAllPorts**):
 ```json
 {
