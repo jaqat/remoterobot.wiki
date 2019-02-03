@@ -31,8 +31,10 @@ Severral steps to inetrate with Selenoid:
 }
 ```
 2. (Re)Start Selenoid with updated **browsers.json** config file.
-3. Get instance of **RemoteRobot** in your code:
-```java
+3. Add dependency to your project:
+
+4. Get instance of **RemoteRobot** in your code:
+```
 URL selenoidUrl = new URL("http://selenoid:4444");
 RemoteWebDriver remoteWebDriver = new RemoteWebDriver(selenoidUrl, new ChromeOptions().merge(capabilities))
 // ...
