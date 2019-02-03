@@ -44,7 +44,7 @@ You need to choose _standalone mode_ if there is a remote host that you want int
 If you use **Selenoid (GGR)** to run web-tests in containers' browsers - you can use our pre-build docker-images with RemoteRobot installed.
 
 ## Simple steps to integrate with Selenoid:
-1. Edit your **browsers.json** config file to use docker-images with **RemoteRobot**:
+1. Edit your **browsers.json** config file to use docker-images with **RemoteRobot** and set option **publishAllPorts** for these images:
 ```json
 {
   "firefox": {
@@ -71,7 +71,7 @@ If you use **Selenoid (GGR)** to run web-tests in containers' browsers - you can
   }
 }
 ```
-2. (Re)Start Selenoid with updated **browsers.json** config file.
+2. Start Selenoid with updated **browsers.json** config file.
 3. Add dependency to your project:
 ```xml
    <dependency>
