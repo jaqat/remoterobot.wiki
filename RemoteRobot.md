@@ -1,5 +1,3 @@
-# Remote Robot
-
 Remote Robot can help you to interact with remote machine by Java Robot.
 
 > * Do you have problems of interaction with browser's native popups which can't be interacted with by Selenium ?
@@ -12,8 +10,8 @@ RemoteJavaRobot is the most helpfull for you if you write tests with Java and Se
 
 ### Use variants
 **RemoteRobot** can be used in 2 ways:
-* Standalone mode
-* Selenoid integration
+* **Standalone mode** (manually start RemoteRobot's server on remote host)
+* **Selenoid integration** (use Selenoid images with installed RemoteRobot)
 
 # Getting Started 
 
@@ -41,10 +39,10 @@ You need to choose _standalone mode_ if there is a remote host that you want int
 
 
 ## Selenoid integration
-If you use **Selenoid (GGR)** to run web-tests in containers' browsers - you can use our pre-build docker-images with RemoteRobot installed.
+If you use **Selenoid (GGR)** to run web-tests in browsers into docker-containers - you can use our pre-build docker-images with RemoteRobot installed.
 
 ## Simple steps to integrate with Selenoid:
-1. Edit your **browsers.json** config file to use docker-images with **RemoteRobot** and set option **publishAllPorts** for these images:
+1. Edit your Selenoid's  **browsers.json** config file to use docker-images with **RemoteRobot** (note the additional option **publishAllPorts**):
 ```json
 {
   "firefox": {
@@ -71,7 +69,7 @@ If you use **Selenoid (GGR)** to run web-tests in containers' browsers - you can
   }
 }
 ```
-2. Start Selenoid with updated **browsers.json** config file.
+2. (Re)Start Selenoid with updated **browsers.json** config file.
 3. Add dependency to your project:
 ```xml
    <dependency>
