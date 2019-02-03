@@ -15,7 +15,11 @@ RemoteJavaRobot is the most helpfull for you if you write tests with Java and Se
 * Standalone mode
 * Selenoid integration
 
-### Standalone mode
+# Getting Started 
+
+## Standalone mode
+
+## Selenoid integration
 
 ### Getting Started 
 You can use **RemoteRobot** by 2 ways:
