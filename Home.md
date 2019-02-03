@@ -9,6 +9,13 @@ Remote Robot can help you to interact with remote machine by Java Robot.
 
 RemoteJavaRobot is the most helpfull for you if you write tests with Java and Selenoid. In this case you can use our docker images with browsers for Selenoid with installed RemoteJavaRobot.
 
+### Available features
+**RemoteRobot** supports the following options:
+* mouse click
+* key press
+* getting pixel's color
+* getting screenshot
+
 ### Use variants
 **RemoteRobot** can be used in 2 ways:
 * **Standalone mode** (manually start RemoteRobot's server on remote host)
