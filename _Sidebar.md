@@ -1,6 +1,6 @@
 ### RemoteRobot
 * [Available features](https://github.com/jaqat/remoterobot/wiki#available-features)
-* [Use variants](https://github.com/jaqat/remoterobot/wiki#use-variants)
+* [Usage](https://github.com/jaqat/remoterobot/wiki#usage)
 ### [Getting started](https://github.com/jaqat/remoterobot/wiki#getting-started)
 * [Standalone mode](https://github.com/jaqat/remoterobot/wiki#standalone-mode)
 * [Selenoid integration](https://github.com/jaqat/remoterobot/wiki#selenoid-integration)
