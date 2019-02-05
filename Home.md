@@ -16,7 +16,7 @@ RemoteJavaRobot is the most helpfull for you if you write tests with Java and Se
 * getting pixel's color
 * getting screenshot
 
-### Use cases
+### Usage
 **RemoteRobot** can be used in 2 ways:
 * **Standalone mode** (manually start RemoteRobot's server on remote host)
 * **Selenoid integration** (use Selenoid images with installed RemoteRobot)
