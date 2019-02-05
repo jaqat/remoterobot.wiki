@@ -97,7 +97,7 @@ remoteRobot.mouseClick(100, 100, InputEvent.BUTTON1_DOWN_MASK);
 ```
 
 # Selenoid Images with RemoteRobot
-Docker-images with **RemoteRobot** you can find [here](https://hub.docker.com/u/remoterobot). They are based on original Selenoid images with installed JRE 8 and RemoteRobot server.
+You can find docker-images with **RemoteRobot** [here](https://hub.docker.com/u/remoterobot). They are based on original Selenoid images with installed JRE 8 and RemoteRobot server.
 
 There is a naming policy of our docker-images:
 ```
