@@ -1,10 +1,10 @@
 # Remote Robot
 Remote Robot can help you to interact with remote machine by Java Robot.
 
-> * Do you have problems of interaction with browser's native popups which can't be interacted with by Selenium ?
+> * Do you have problems of interaction with browser's native popups which can't be solved by Selenium ?
 > * Use RemoteJavaRobot !
 
-> * Are you want to interact with screen on remote machine (get screenshots / click by mouse or use any another actions provided by Java Robot) ?
+> * Do you want to interact with screen on remote machine (get screenshots / click by mouse or use any another actions provided by Java Robot) ?
 > * Use RemoteJavaRobot !
 
 RemoteJavaRobot is the most helpfull for you if you write tests with Java and Selenoid. In this case you can use our docker images with browsers for Selenoid with installed RemoteJavaRobot.
@@ -16,7 +16,7 @@ RemoteJavaRobot is the most helpfull for you if you write tests with Java and Se
 * getting pixel's color
 * getting screenshot
 
-### Use variants
+### Use cases
 **RemoteRobot** can be used in 2 ways:
 * **Standalone mode** (manually start RemoteRobot's server on remote host)
 * **Selenoid integration** (use Selenoid images with installed RemoteRobot)
@@ -24,7 +24,7 @@ RemoteJavaRobot is the most helpfull for you if you write tests with Java and Se
 # Getting Started 
 
 ## Standalone mode
-You need to choose _standalone mode_ if there is a remote host that you want interacting with
+You need to choose _standalone mode_ if there is a remote host that you want to interacting with
 1. Download **remote-robot-server.jar** and run it on remote host with command:
 > java -jar /remote-robot-server.jar 5555 
 2. Add dependency in your project:
@@ -33,7 +33,7 @@ You need to choose _standalone mode_ if there is a remote host that you want int
 >             <artifactId>client</artifactId>
 >             <version>${version}</version>
 >         </dependency>
-3. In you code create RemoteRobot instance:
+3. Сreate RemoteRobot instance in you code:
 > URL machineWithRemoteRobotServerUrl = new URL("http://remote-host:5555")
 > RemoteRobot robot = RemoteRobot(remoteHostWithRemoteRobotServerUrl);
 4. And use available actions with remote machine:
@@ -87,7 +87,7 @@ More information about Selenoid you can find [here](http://github.com/aerokube/s
         <version>${version}</version>
     </dependency>
 ```
-4. Get instance of **RemoteRobot** in your code:
+4. Сreate RemoteRobot instance in you code:
 ```
 URL selenoidUrl = new URL("http://selenoid:4444");
 RemoteWebDriver remoteWebDriver = new RemoteWebDriver(selenoidUrl, new ChromeOptions().merge(capabilities))
