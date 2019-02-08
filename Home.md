@@ -25,11 +25,11 @@ RemoteJavaRobot is the most helpfull for you if you write tests with Java and Se
 
 ## Standalone mode
 You need to choose _standalone mode_ if there is a remote host that you want to interacting with
-1. Download **remote-robot-server.jar** and run it on remote host with command:
+1. Download **remote-robot-server.jar** (from attached files in releases) and run it on remote host with command:
 > java -jar /remote-robot-server.jar 5555 
 2. Add dependency in your project:
 >         <dependency>
->             <groupId>com.github.jaqat.remoterobot</groupId>
+>             <groupId>io.github.jaqat.remoterobot</groupId>
 >             <artifactId>client</artifactId>
 >             <version>${version}</version>
 >         </dependency>
