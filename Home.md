@@ -34,8 +34,7 @@ You need to choose _standalone mode_ if there is a remote host that you want to 
 >             <version>${version}</version>
 >         </dependency>
 3. Сreate RemoteRobot instance in you code:
-> URL machineWithRemoteRobotServerUrl = new URL("http://remote-host:5555")
-> RemoteRobot robot = RemoteRobot(remoteHostWithRemoteRobotServerUrl);
+> RemoteRobot robot = RemoteRobot(new URL("http://remote-host:5555"));
 4. And use available actions with remote machine:
 > remoteRobot.mouseClick(100, 200, InputEvent.BUTTON1_DOWN_MASK);
 
@@ -58,7 +57,7 @@ More information about Selenoid you can find [here](http://github.com/aerokube/s
     "default": "64.0",
     "versions": {
       "64.0": {
-        "image": "remoterobot/selenoid_firefox_64.0:v0.1",
+        "image": "remoterobot/selenoid_firefox_64.0:v0.3",
         "port": "4444",
         "path": "/wd/hub",
         "publishAllPorts": true
@@ -69,7 +68,7 @@ More information about Selenoid you can find [here](http://github.com/aerokube/s
     "default": "72.0",
     "versions": {
       "72.0": {
-        "image": "remoterobot/selenoid_chrome_72.0:v0.1",
+        "image": "remoterobot/selenoid_chrome_72.0:v0.3",
         "port": "4444",
         "path": "/",
         "publishAllPorts": true
@@ -82,17 +81,16 @@ More information about Selenoid you can find [here](http://github.com/aerokube/s
 3. Add dependency to your project:
 ```xml
    <dependency>
-        <groupId>com.github.jaqat.remoterobot</groupId>
+        <groupId>io.github.jaqat.remoterobot</groupId>
         <artifactId>client</artifactId>
         <version>${version}</version>
     </dependency>
 ```
 4. Сreate RemoteRobot instance in you code:
 ```
-URL selenoidUrl = new URL("http://selenoid:4444");
-RemoteWebDriver remoteWebDriver = new RemoteWebDriver(selenoidUrl, new ChromeOptions().merge(capabilities))
+RemoteWebDriver remoteWebDriver = new RemoteWebDriver(new URL("http://selenoid:4444"), new ChromeOptions())
 // ...
-RemoteRobot remoteRobot = SelenoidUtils..getRemoteRobot(selenoidUrl, remoteWebDriver);
+RemoteRobot remoteRobot = SelenoidUtils.getRemoteRobot(remoteWebDriver);
 remoteRobot.mouseClick(100, 100, InputEvent.BUTTON1_DOWN_MASK);
 ```
 
