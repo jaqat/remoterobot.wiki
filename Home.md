@@ -88,7 +88,10 @@ More information about Selenoid you can find [here](http://github.com/aerokube/s
 ```
 4. Сreate RemoteRobot instance in you code:
 ```
-RemoteWebDriver remoteWebDriver = new RemoteWebDriver(new URL("http://selenoid:4444"), new ChromeOptions())
+RemoteWebDriver remoteWebDriver = new RemoteWebDriver(
+    new URL("http://selenoid:4444"), 
+    new ChromeOptions()
+);
 // ...
 RemoteRobot remoteRobot = SelenoidUtils.getRemoteRobot(remoteWebDriver);
 remoteRobot.mouseClick(100, 100, InputEvent.BUTTON1_DOWN_MASK);
